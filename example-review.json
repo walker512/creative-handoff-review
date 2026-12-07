@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "plan": {
+    "operation": "reuse",
+    "recipient": "brand-b",
+    "channel": "web",
+    "market": "gb",
+    "start": "2026-12-10",
+    "end": "2027-01-10",
+    "roots": [
+      "campaign"
+    ]
+  },
+  "assets": [
+    {
+      "id": "campaign",
+      "revision": "r1",
+      "classification": "ordinary",
+      "availability": "present",
+      "dependencies": [
+        "video"
+      ],
+      "reviews": [
+        {
+          "operation": "reuse",
+          "recipient": "brand-b",
+          "channel": "web",
+          "market": "gb",
+          "start": "2026-12-10",
+          "end": "2027-01-10",
+          "id": "campaign-reuse",
+          "revision": "r1",
+          "decision": "allowed"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "revision": "r1",
+      "classification": "ordinary",
+      "availability": "present",
+      "dependencies": [
+        "music"
+      ],
+      "reviews": [
+        {
+          "operation": "reuse",
+          "recipient": "brand-b",
+          "channel": "web",
+          "market": "gb",
+          "start": "2026-12-10",
+          "end": "2027-01-10",
+          "id": "video-reuse",
+          "revision": "r1",
+          "decision": "allowed"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "revision": "r1",
+      "classification": "ordinary",
+      "availability": "present",
+      "dependencies": [],
+      "reviews": [
+        {
+          "operation": "archive",
+          "recipient": "brand-b",
+          "channel": "web",
+          "market": "gb",
+          "start": "2026-12-10",
+          "end": "2027-01-10",
+          "id": "music-archive",
+          "revision": "r1",
+          "decision": "allowed"
+        },
+        {
+          "operation": "reuse",
+          "recipient": "brand-b",
+          "channel": "web",
+          "market": "gb",
+          "start": "2026-12-10",
+          "end": "2026-12-31",
+          "id": "music-short",
+          "revision": "r1",
+          "decision": "allowed"
+        },
+        {
+          "operation": "reuse",
+          "recipient": "brand-b",
+          "channel": "web",
+          "market": "gb",
+          "start": "2026-12-10",
+          "end": "2027-01-10",
+          "id": "music-full",
+          "revision": "r1",
+          "decision": "allowed"
+        }
+      ]
+    }
+  ]
+}
